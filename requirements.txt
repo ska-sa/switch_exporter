@@ -1,14 +1,14 @@
 -c https://raw.githubusercontent.com/ska-sa/katsdpdockerbase/master/docker-base-build/base-requirements.txt
 
-#removed the pins, to be handled by uv
+# removed the pins, to be handled by uv
 aiomonitor
 aiohttp
 async-timeout
 asyncssh
 attrs
-cffi          # via cryptography
-cryptography      # via asyncssh
+cffi               # via cryptography
+cryptography       # via asyncssh
 katsdpservices
 prometheus-client
 pycparser          # via cffi
-typing-extensions # via cryptography - to override base-requirements.txt above
+typing-extensions  # via cryptography - to override base-requirements.txt above
